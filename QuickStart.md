@@ -24,7 +24,7 @@ Now `grunt build` will succeed.
 ## Initializing
 See the below example.
 
-```
+```javascript
 angular.module('yourApp', ['idb.utils'])
     .run(function ($http, $rootScope, $log, ngDexie) {
             // This function can be used to configure the database and sync
