@@ -5,14 +5,14 @@ ngDexie.put(storename, object);
 ##Parameters
 |parameter|description|
 | ------  | --------- | 
-|storename|this is the name off the table|
-|object   |object that will be saved to the database|
+|storename|objectstore name|
+|object   |object that will be saved into the objectstore|
 
 ##Return
-Promise which will resolve when the object is saved to the database
+Promise which will resolve when the object is saved to the objectstore
 
 ##Description
-Save an object to the database. If the object does not exist it will be added.
+Save an object to the objectstore. If the object does not exist it will be added.
 
 ##Example
 ```javascript
