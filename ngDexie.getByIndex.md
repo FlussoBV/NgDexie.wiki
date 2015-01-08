@@ -14,7 +14,7 @@ ngDexie.getByIndex(storename, index, value);
 Promise with the requested object or null if not found
 
 ##Description
-Retrieve an object from an objectstore using an index
+Retrieve an object from an objectstore using an index. If more then one object is found the first one will be returned.
 
 
 ##Example
