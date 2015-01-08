@@ -1,4 +1,4 @@
-After completing the quick start you can start using the api off NgDexie.
+After completing the [[QuickStart||quick start]] you can start using the api off NgDexie.
 
 ## API index
 [[ngDexie.init|ngDexie.init]]  
