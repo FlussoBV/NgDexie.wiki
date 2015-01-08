@@ -7,6 +7,7 @@ After completing the quick start you can start using the api off NgDexie.
 [[ngDexie.get|ngDexie.get]]  
 [[ngDexie.getByIndex|ngDexie.getByIndex]]  
 [[ngDexie.list|ngDexie.list]]  
+[[ngDexie.listByIndex|ngDexie.listByIndex]]  
 [[ngDexie.put|ngDexie.put]]  
 [[ngDexie.resync|ngDexie.resync]]  
 [[ngDexie.unsyncedChanges|ngDexie.unsyncedChanges]]  
