@@ -1,6 +1,6 @@
 ##Syntax
 ```
-ngDexie.deepClone(value);
+ngDexieUtils.deepClone(value);
 ```
 ##Parameters
 |parameter|description|
@@ -17,5 +17,5 @@ This will use [Dexie.deepClone]{https://github.com/dfahlander/Dexie.js/wiki/Dexi
 ##Example
 ```javascript
 var note = {id:1, title:'just an title', action: 'create more documentation' };
-var note2 = ngDexie.deepClone(note);
+var note2 = ngDexieUtils.deepClone(note);
 ```
