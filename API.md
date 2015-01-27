@@ -11,7 +11,7 @@ After completing the [[quick start|QuickStart]] you can start using the api off 
 [[ngDexie.put|ngDexie.put]]  
 
 ### ngDexieUtils
-[[ngDexieUtils.deepClone|ngDexie.deepClone]] 
+[[ngDexieUtils.deepClone|ngDexieUtils.deepClone]] 
 
 ### ngDexieSync
 [[ngDexieSync.resync|ngDexieSync.resync]]  
