@@ -25,31 +25,28 @@ Now `grunt build` will succeed.
 See the below example.
 
 ```javascript
-angular.module('yourApp', ['idb.utils'])
-    .run(function ($http, $rootScope, $log, ngDexie) {
-            // This function can be used to configure the database and sync
-            var configuration = function(db){
-                db.version(1).stores({
-                    mytable: "id", 
-                });
-                db.on('error', function (err) {
-                    // Catch all uncatched DB-related errors and exceptions
-                    $log.error("db error", err);
-                });
-            };
-
-            // Initialize :: Dexie
-            ngDexie.init("mydatabase", configuration, false).then(function(){
-                $log.debug("APPJS :: database open");
+angular.module('yourApp', ['ngdexie', 'ngdexie.sync'])
+    .config(function(ngDexieProvider){
+        ngDexieProvider.setOptions({name: 'databaseName', debug: false});
+        ngDexieProvider.setConfiguration(function (db) {
+            db.version(1).stores({
+                notes: "++id,title",
+            });
+            db.on('error', function (err) {
+                // Catch all uncatched DB-related errors and exceptions
+                console.error("db error err=" + err);
             });
     });
 ```
-In this code we first create an function called `configuration` which will be used to initialize the Dexie library. In this code we have an handle to an closed Dexie object called `db`. All `db` calls like [db.version](https://github.com/dfahlander/Dexie.js/wiki/Dexie.version%28%29) and [db.on](https://github.com/dfahlander/Dexie.js/wiki/Dexie.on%28%29) are straight on the Dexie object so see the dexiejs [documentation](https://github.com/dfahlander/Dexie.js/wiki/Dexie).  
+During the module configuration phase, we need to configure the database. There are 2 properties for this:
+* ngDexieProvider.setOptions for setting the database name and to set debug to true;
+* mgDexieProvider.setConfiguration handles a function to coonfigure your datbase see Dexe.Js for more information.
 
-The most important line is the `ngDexie.init` call. This will initialize ngDexie and DexieJs. Check the api documentation for the exact parameter usage. But you specify the datatabase name, configuration function and if we are in debug mode. The init returns an promise which can be used to do things when the database is open.
+All `db` calls like [db.version](https://github.com/dfahlander/Dexie.js/wiki/Dexie.version%28%29) and [db.on](https://github.com/dfahlander/Dexie.js/wiki/Dexie.on%28%29) are straight on the Dexie object so see the dexiejs [documentation](https://github.com/dfahlander/Dexie.js/wiki/Dexie).
 
 Now you are able to use ngDexie in your controllers!
 
-See the api for more information
+
+See the [api](https://github.com/FlussoBV/NgDexie/wiki/API) for more information.
 
 
