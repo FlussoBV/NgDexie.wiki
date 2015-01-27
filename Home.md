@@ -1,4 +1,4 @@
-Welcome to the NgDexie wiki!
+##Welcome to the NgDexie wiki!
 
 A good start point would be the [quickstart](https://github.com/FlussoBV/NgDexie/wiki/QuickStart)
 
