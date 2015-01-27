@@ -40,7 +40,7 @@ angular.module('yourApp', ['ngdexie', 'ngdexie.sync'])
 ```
 During the module configuration phase, we need to configure the database. There are 2 properties for this:
 * ngDexieProvider.setOptions for setting the database name and to set debug to true;
-* mgDexieProvider.setConfiguration handles a function to coonfigure your datbase see Dexe.Js for more information.
+* ngDexieProvider.setConfiguration handles a function to coonfigure your datbase see Dexe.Js for more information.
 
 All `db` calls like [db.version](https://github.com/dfahlander/Dexie.js/wiki/Dexie.version%28%29) and [db.on](https://github.com/dfahlander/Dexie.js/wiki/Dexie.on%28%29) are straight on the Dexie object so see the dexiejs [documentation](https://github.com/dfahlander/Dexie.js/wiki/Dexie).
 
