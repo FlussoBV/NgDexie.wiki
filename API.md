@@ -2,10 +2,9 @@ After completing the [[quick start|QuickStart]] you can start using the api off 
 
 ## API index
 ### ngDexie 
-[[ngDexie.db|ngDexie.db]]  
- 
 [[ngDexie.get|ngDexie.get]]  
 [[ngDexie.getByIndex|ngDexie.getByIndex]]  
+[[ngDexie.getDb|ngDexie.getDb]]  
 [[ngDexie.list|ngDexie.list]]  
 [[ngDexie.listByIndex|ngDexie.listByIndex]]  
 [[ngDexie.put|ngDexie.put]]  
