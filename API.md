@@ -12,6 +12,7 @@ After completing the [[quick start|QuickStart]] you can start using the api off 
 ### ngDexieUtils
 [[ngDexieUtils.deepClone|ngDexieUtils.deepClone]] 
 
-### ngDexieSync
+### ngDexieSync (Alpha)
+Since [Dexie.Syncable](https://github.com/dfahlander/Dexie.js/wiki/Dexie.Syncable.js) is still alpha fase, this is also Alpha for ngDexie. However it works fine for our current projects. 
 [[ngDexieSync.resync|ngDexieSync.resync]]  
 [[ngDexieSync.unsyncedChanges|ngDexieSync.unsyncedChanges]]  
