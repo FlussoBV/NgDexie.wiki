@@ -5,11 +5,11 @@ After completing the [[quick start|QuickStart]] you can start using the api off 
 [[ngDexie.get|ngDexie.get]]  
 [[ngDexie.getByIndex|ngDexie.getByIndex]]  
 [[ngDexie.getDb|ngDexie.getDb]]  
-[[ngDexie.getDb|ngDexie.getTransaction]]  
+[[ngDexie.getTransaction|ngDexie.getTransaction]]  
 [[ngDexie.list|ngDexie.list]]  
 [[ngDexie.listByIndex|ngDexie.listByIndex]]  
 [[ngDexie.put|ngDexie.put]]  
-[[ngDexie.put|ngDexie.reopen]]  
+[[ngDexie.reopen|ngDexie.reopen]]  
 
 ### ngDexieUtils
 [[ngDexieUtils.deepClone|ngDexieUtils.deepClone]] 
