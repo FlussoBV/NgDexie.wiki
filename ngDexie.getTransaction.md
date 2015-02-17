@@ -13,7 +13,7 @@ The returned promise can be used to detect when the transaction is done. Also an
 ##Example
 ```javascript
 $scope.myNotesOrderByTitle = [];
-ngDexie.getDb('mynotes', function(db) {
+ngDexie.getTransaction('mynotes', function(db) {
   db.mynotes.put({id:1, title: 'mybook'});
 }).then(
    function(){
