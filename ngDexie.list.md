@@ -1,6 +1,6 @@
 ##Syntax
 ```
-ngDexie.list(storename;
+ngDexie.list(storename);
 ```
 ##Parameters
 |parameter|description|
