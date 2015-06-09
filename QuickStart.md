@@ -9,23 +9,13 @@ To start using NgDexie you will need to install it with bower:
 ```
 bower install ng-dexie --save
 ```
-This will install the ng-dexie library, but also the dexie.js library.
-At the moment there is a small problem with the dexie.js library as it installs the minified source. We can fix this for now by editing the bower.json. Look for the line:
-```
-"main": "dist/latest/Dexie.min.js",
-```
-and change it into this:
-```
-"main": "dist/latest/Dexie.js",
-```
-Now `grunt build` will succeed.
 
 
 ## Initializing
 See the below example.
 
 ```javascript
-angular.module('yourApp', ['ngdexie', 'ngdexie.sync'])
+angular.module('yourApp', ['ngdexie', 'ngdexie.ui'])
     .config(function(ngDexieProvider){
         ngDexieProvider.setOptions({name: 'databaseName', debug: false});
         ngDexieProvider.setConfiguration(function (db) {
