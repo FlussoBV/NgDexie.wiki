@@ -13,3 +13,9 @@ After completing the [[quick start|QuickStart]] you can start using the api off 
 
 ### ngDexieUtils
 [[ngDexieUtils.deepClone|ngDexieUtils.deepClone]]
+[[ngDexieUtils.debounce|ngDexieUtils.debounce]]
+
+### ngDexieUi (Alpha)
+[[ngDexieBind.bind|ngDexieBind.bind]]
+[[ngDexieBind.unbind|ngDexieBind.unbind]]
+[[ngDexieBind.unbindScope|ngDexieBind.unbindScope]]
