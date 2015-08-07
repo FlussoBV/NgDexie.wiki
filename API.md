@@ -9,6 +9,7 @@ After completing the [[quick start|QuickStart]] you can start using the api off 
 [[ngDexie.list|ngDexie.list]]  
 [[ngDexie.listByIndex|ngDexie.listByIndex]]  
 [[ngDexie.put|ngDexie.put]]  
+[[ngDexie.remove|ngDexie.remove]]  
 [[ngDexie.reopen|ngDexie.reopen]]  
 
 ### ngDexieUtils
