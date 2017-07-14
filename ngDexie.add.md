@@ -1,20 +1,20 @@
-##Syntax
+## Syntax
 ```
 ngDexie.add(storename, object);
 ```
-##Parameters
+## Parameters
 |parameter|description|
 | ------  | --------- | 
 |storename|objectstore name|
 |object   |object that will be saved into the objectstore|
 
-##Return
+## Return
 Promise which will resolve when the object is saved to the objectstore
 
-##Description
+## Description
 Save an object to the objectstore. If the object already exist it will throw an error.
 
-##Example
+## Example
 ```javascript
 var note = {id:1, title:'just an title', action: 'create more documentation' };
 
