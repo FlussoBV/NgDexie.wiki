@@ -1,14 +1,14 @@
-##Syntax
+## Syntax
 ```
 ngDexie.reopen(function(db){});
 ```
-##Return
+## Return
 promise
 
-##Description
+## Description
 This will close the database, call the given function with an closed db as parameter and then open the database. The promise will be resolved when the database is open again.
 
-##Example
+## Example
 ```javascript
 ngDexie.reopen(function(db) {
   console.log("database is closed");
