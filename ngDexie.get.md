@@ -1,22 +1,22 @@
-##Syntax
+## Syntax
 ```
 ngDexie.get(storename, id);
 ```
-##Parameters
+## Parameters
 |parameter|description|
 | ------  | --------- | 
 |storename|objectstore name|
 |id|the primary key of the objectstore|
 
 
-##Return
+## Return
 Promise with the requested object or null if not found
 
-##Description
+## Description
 Retrieve an object from an objectstore
 
 
-##Example
+## Example
 ```javascript
 var noteId = 1;
 
