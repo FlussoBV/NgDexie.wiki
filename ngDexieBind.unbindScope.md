@@ -1,19 +1,19 @@
-##Syntax
+## Syntax
 ```
 ngDexieBind.unbindScope(scope);
 ```
-##Parameters
+## Parameters
 |parameter|description|
 | ------  | --------- | 
 |scope      |The scope which will hold the property name|
 
-##Return
+## Return
 Nothing
 
-##Description
+## Description
 This will unbind all the properties which are bound to the scope.
 
-##Example
+## Example
 ```javascript
 ngDexieBind.unbind($scope);
 ```
