@@ -1,21 +1,21 @@
-##Syntax
+## Syntax
 ```
 ngDexie.list(storename);
 ```
-##Parameters
+## Parameters
 |parameter|description|
 | ------  | --------- | 
 |storename|objectstore name|
 
 
-##Return
+## Return
 Promise with the requested array
 
-##Description
+## Description
 Retrieve all objects from an objectstore
 
 
-##Example
+## Example
 ```javascript
 
 ngDexie.list('mynotes').then(function(data){
