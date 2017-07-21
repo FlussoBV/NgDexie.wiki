@@ -1,18 +1,18 @@
-##Syntax
+## Syntax
 ```
 var db = ngDexie.db(function(db){}, doApply);
 ```
-##Return
+## Return
 Dexie class
 
-##Description
+## Description
 This will returns the Dexie db class. Which can be used to do many cool things.
 Be aware dat the promises returned by the Dexie class are out off scope for angular.
 So you so should problaby use `$scope.$apply` if you do not get the results expected.
 
 Also you can use the parameters to use the db, which has a bit more isolated scope. The first parameter is an function which will receive the db as an parameter. doApply can be true or false. If true it will wrap the function in a `$scope.apply()`.
 
-##Example
+## Example
 ```javascript
 // Using the result db
 $scope.myNotesOrderByTitle = [];
