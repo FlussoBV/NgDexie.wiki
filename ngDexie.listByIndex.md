@@ -1,8 +1,8 @@
-##Syntax
+## Syntax
 ```
 ngDexie.listByIndex(storename, index, value);
 ```
-##Parameters
+## Parameters
 |parameter|description|
 | ------  | --------- | 
 |storename|objectstore name|
@@ -10,14 +10,14 @@ ngDexie.listByIndex(storename, index, value);
 |value| index value|
 
 
-##Return
+## Return
 Promise with the requested objects or null if not found
 
-##Description
+## Description
 Retrieve objects from an objectstore using the index
 
 
-##Example
+## Example
 ```javascript
 var noteId = 1;
 
